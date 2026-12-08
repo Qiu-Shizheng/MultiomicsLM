@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multiomicslm"
+version = "1.1.0"
+description = "Pretrained encoders for proteomic and metabolomic data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "torch>=2.6",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "tqdm>=4.64",
+]
+[project.scripts]
+multiomicslm-disease = "multiomicslm.disease:main"
+multiomicslm-molecular = "multiomicslm.molecular:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+multiomicslm = ["feature_schema.json"]

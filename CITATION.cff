@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "https://doi.org/10.5281/zenodo.24958609"
+title: "MultiomicsLM: Pretrained encoders for proteomic and metabolomic data"
+type: software
+authors:
+  - family-names: Qiu
+    given-names: Shizheng
+version: "1.1.0"
+repository-code: "https://github.com/Qiu-Shizheng/MultiomicsLM"
+license: MIT
+doi: "10.5281/zenodo.24958609"

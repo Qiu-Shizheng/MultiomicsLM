@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+/pretrained/
+/runs/
+/disease-cpu/
+/disease-gpu/
+/MultiomicsLM-*.zip

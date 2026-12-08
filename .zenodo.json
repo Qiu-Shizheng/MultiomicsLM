@@ -1,0 +1,10 @@
+{
+  "title": "MultiomicsLM: Pretrained encoders for proteomic and metabolomic data",
+  "description": "PyTorch source code and pretrained weights for joint proteomic and metabolomic representations, molecular reconstruction and disease prediction. A randomly generated cohort of 1,000 synthetic participants demonstrates classifier training and prediction on CPU and CUDA.",
+  "creators": [{"name": "Qiu, Shizheng"}],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["proteomics", "metabolomics", "pretrained model", "synthetic data"],
+  "related_identifiers": [{"identifier": "https://github.com/Qiu-Shizheng/MultiomicsLM", "relation": "isSupplementTo", "scheme": "url"}]
+}
